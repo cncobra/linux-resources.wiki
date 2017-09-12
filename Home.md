@@ -3,28 +3,28 @@
 ***
 
 CentOS6.8下载地址：
- > 32位 http://mirrors.sohu.com/centos/6.8/isos/i386/CentOS-6.8-i386-bin-DVD1.iso  
- > 64位 http://mirrors.sohu.com/centos/6.8/isos/x86_64/CentOS-6.8-x86_64-bin-DVD1.iso
+> 32位 http://mirrors.sohu.com/centos/6.8/isos/i386/CentOS-6.8-i386-bin-DVD1.iso  
+> 64位 http://mirrors.sohu.com/centos/6.8/isos/x86_64/CentOS-6.8-x86_64-bin-DVD1.iso
 
 centos6.5:
- > 64位下载地址：http://pan.baidu.com/s/1sl5r02T  
- > 32位下载地址：http://pan.baidu.com/s/1b4QoKe
+> 64位下载地址：http://pan.baidu.com/s/1sl5r02T  
+> 32位下载地址：http://pan.baidu.com/s/1b4QoKe
 
 centos老版本下载地址：
- > http://vault.centos.org/  
+> http://vault.centos.org/  
 
 vmware10下载地址：
- > http://pan.baidu.com/s/1eQxOVPC  
+> http://pan.baidu.com/s/1eQxOVPC  
 
 mysql下载地址：
- > 5.1_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.73-linux-x86_64-glibc23.tar.gz  
- > 5.1_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.73-linux-i686-glibc23.tar.gz  
- > 5.5_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.50-linux2.6-x86_64.tar.gz  
- > 5.5_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.50-linux2.6-i686.tar.gz  
- > 5.6_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.31-linux-glibc2.5-i686.tar.gz  
- > 5.6_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.31-linux-glibc2.5-x86_64.tar.gz  
- > 5.5源码包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.50.tar.gz  
- > 5.6源码包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.31.tar.gz  
+> 5.1_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.73-linux-x86_64-glibc23.tar.gz  
+> 5.1_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.73-linux-i686-glibc23.tar.gz  
+> 5.5_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.50-linux2.6-x86_64.tar.gz  
+> 5.5_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.50-linux2.6-i686.tar.gz  
+> 5.6_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.31-linux-glibc2.5-i686.tar.gz  
+> 5.6_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.31-linux-glibc2.5-x86_64.tar.gz  
+> 5.5源码包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.50.tar.gz  
+> 5.6源码包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.31.tar.gz  
 
 apache下载地址:   
 
@@ -45,19 +45,19 @@ php下载地址：
     其他版本： http://php.net/releases/
 
 memcache php扩展下载地址：  
- > http://www.apelearn.com/bbs/data/attachment/forum/memcache-2.2.3.tgz  
+> http://www.apelearn.com/bbs/data/attachment/forum/memcache-2.2.3.tgz  
 
 memcached下载地址：  
- > http://memcached.org/files/memcached-1.4.24.tar.gz  
+> http://memcached.org/files/memcached-1.4.24.tar.gz  
 
 redis下载地址：
- > https://codeload.github.com/antirez/redis/tar.gz/2.8.21  (下载后改名redis-2.8.21.tar.gz)  
+> https://codeload.github.com/antirez/redis/tar.gz/2.8.21  (下载后改名redis-2.8.21.tar.gz)  
 
 redis php扩展下载地址：
- > https://codeload.github.com/phpredis/phpredis/zip/develop （下载后改名phpredis-develop.zip）   
+> https://codeload.github.com/phpredis/phpredis/zip/develop （下载后改名phpredis-develop.zip）   
 
 mongodb php扩展下载地址：
- > https://github.com/mongodb/mongo-php-driver-legacy/archive/master.zip   
+> https://github.com/mongodb/mongo-php-driver-legacy/archive/master.zip   
 
 pureftp下载地址：
 
@@ -66,9 +66,9 @@ pureftp下载地址：
     http://down.anxia.com/pure-ftpd-1.0.42.tar.gz（这个国内地址，下载速度噌噌的）
 
 java JDK下载地址：
- > 1.8版本 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html   
- > 同学提供的下载地址（1.8 32位） http://pirate.oss-cn-shenzhen.aliyuncs.com/jdk-8u31-linux-i586.tar.gz   
- > 1.7版本下载地址  http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html   
+> 1.8版本 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html   
+> 同学提供的下载地址（1.8 32位） http://pirate.oss-cn-shenzhen.aliyuncs.com/jdk-8u31-linux-i586.tar.gz   
+> 1.7版本下载地址  http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html   
 
 tomcat下载地址：
 
